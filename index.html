@@ -478,7 +478,7 @@
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 14px;
-      margin-bottom: 16px;
+      margin-bottom: 18px;
     }
 
     .stat-box {
@@ -499,6 +499,109 @@
       font-size: 1.28rem;
       margin-top: 4px;
       display: block;
+    }
+
+    /* Grafik Batang Pemasukan vs Pengeluaran */
+    .chart-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .chart-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .chart-head h3 {
+      font-size: 1.05rem;
+    }
+
+    .chart-legend {
+      display: flex;
+      gap: 16px;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .legend-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 4px;
+      display: inline-block;
+    }
+
+    .chart-rows {
+      display: grid;
+      gap: 16px;
+    }
+
+    .chart-group {
+      border-bottom: 1px solid var(--surface-soft);
+      padding-bottom: 12px;
+    }
+
+    .chart-group:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .chart-label {
+      font-weight: 700;
+      font-size: 0.94rem;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    .bar-line {
+      display: grid;
+      grid-template-columns: 95px 1fr auto;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 6px;
+      font-size: 0.88rem;
+    }
+
+    .bar-track {
+      width: 100%;
+      height: 16px;
+      background: var(--surface-soft);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+
+    .bar-fill.in {
+      background: var(--success);
+    }
+
+    .bar-fill.out {
+      background: var(--danger);
+    }
+
+    .bar-val {
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      min-width: 108px;
+      text-align: right;
     }
 
     .table-wrap {
@@ -595,6 +698,15 @@
         grid-template-columns: 1fr;
       }
 
+      .bar-line {
+        grid-template-columns: 82px 1fr auto;
+        font-size: 0.84rem;
+      }
+
+      .bar-val {
+        min-width: 92px;
+      }
+
       .menu-toggle {
         display: inline-block;
       }
@@ -660,7 +772,7 @@
             <p>Semua informasi dan layanan utama mudah diakses:</p>
             <ul class="quick-list">
               <li><strong>Surat Pengantar:</strong> Isi form online, diproses pengurus</li>
-              <li><strong>Kas Lingkungan:</strong> Bisa difilter per bulan & transparan</li>
+              <li><strong>Kas Lingkungan:</strong> Ada grafik & bisa difilter per bulan</li>
               <li><strong>Kontak Langsung:</strong> Terhubung ke WhatsApp pengurus</li>
             </ul>
           </div>
@@ -750,7 +862,7 @@
         <div class="section-head">
           <div>
             <h2>Catatan Kas Lingkungan</h2>
-            <p>Rekap pemasukan dan pengeluaran kas RT 004 / RW 004.</p>
+            <p>Grafik ringkasan serta rincian pemasukan dan pengeluaran kas RT 004 / RW 004.</p>
           </div>
           <div class="kas-toolbar">
             <label for="kasMonthFilter">Pilih Bulan:</label>
@@ -773,6 +885,17 @@
             <small>Saldo Kas Saat Ini</small>
             <strong id="saldoKas">Rp0</strong>
           </div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-head">
+            <h3>Grafik Pemasukan vs Pengeluaran</h3>
+            <div class="chart-legend">
+              <span class="legend-item"><span class="legend-dot" style="background: var(--success);"></span> Pemasukan</span>
+              <span class="legend-item"><span class="legend-dot" style="background: var(--danger);"></span> Pengeluaran</span>
+            </div>
+          </div>
+          <div class="chart-rows" id="kasChart"></div>
         </div>
 
         <div class="table-wrap">
@@ -847,7 +970,7 @@
   </footer>
 
   <script>
-    const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyvNrOcqU1NSq16LvUxlpCYpCSIBe8tgGPma6wacT1Kyh-ro5gOQ53b5wsdINSmyfhzEA/exec";
+    const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyfLMGH9942lOKxSUrkVap8waweVUJ9RwfZZQrkIaWIfXc6NOtcKvda064STkWkmmeS/exec";
     const WA_PENGURUS = "6281200000000";
     const WA_PENGURUS_LABEL = "0812-0000-0000";
     const WA_PENGURUS_PESAN = "Assalamu'alaikum, saya warga RT 004 / RW 004 Cilandak Timur ingin bertanya/berkoordinasi.";
@@ -1081,6 +1204,57 @@
       renderKas(allKas);
     });
 
+    function renderKasChart(items) {
+      const chartEl = document.getElementById("kasChart");
+      if (!items || !items.length) {
+        chartEl.innerHTML = `<p style="color: var(--muted); font-size: 0.92rem;">Belum ada data kas untuk ditampilkan pada grafik.</p>`;
+        return;
+      }
+
+      const groups = new Map();
+      items.forEach((row) => {
+        const info = parseMonthInfo(row.tanggal) || { key: "lainnya", label: "Periode Lainnya" };
+        if (!groups.has(info.key)) {
+          groups.set(info.key, { label: info.label, masuk: 0, keluar: 0 });
+        }
+        const entry = groups.get(info.key);
+        const jenis = (row.jenis || "").toLowerCase();
+        const nominal = Number(row.nominal || 0);
+        if (jenis === "masuk") entry.masuk += nominal;
+        if (jenis === "keluar") entry.keluar += nominal;
+      });
+
+      const sortedKeys = Array.from(groups.keys()).sort().reverse();
+      let maxVal = 0;
+      sortedKeys.forEach((k) => {
+        const g = groups.get(k);
+        if (g.masuk > maxVal) maxVal = g.masuk;
+        if (g.keluar > maxVal) maxVal = g.keluar;
+      });
+      if (maxVal === 0) maxVal = 1;
+
+      chartEl.innerHTML = sortedKeys.map((k) => {
+        const g = groups.get(k);
+        const inPct = Math.round((g.masuk / maxVal) * 100);
+        const outPct = Math.round((g.keluar / maxVal) * 100);
+        return `
+          <div class="chart-group">
+            <div class="chart-label">${g.label}</div>
+            <div class="bar-line">
+              <span class="masuk">Masuk</span>
+              <div class="bar-track"><div class="bar-fill in" style="width: ${inPct}%"></div></div>
+              <span class="bar-val masuk">${formatRupiah(g.masuk)}</span>
+            </div>
+            <div class="bar-line">
+              <span class="keluar">Keluar</span>
+              <div class="bar-track"><div class="bar-fill out" style="width: ${outPct}%"></div></div>
+              <span class="bar-val keluar">${formatRupiah(g.keluar)}</span>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
     function renderKas(kasList) {
       const tbody = document.getElementById("kasBody");
       const items = (kasList || []).filter((row) => {
@@ -1088,6 +1262,8 @@
         const info = parseMonthInfo(row.tanggal);
         return info && info.key === activeMonth;
       });
+
+      renderKasChart(items);
 
       let masuk = 0;
       let keluar = 0;
@@ -1109,3 +1285,89 @@
               <td class="${jenis === "keluar" ? "keluar" : "masuk"}">${formatRupiah(nominal)}</td>
             </tr>
           `;
+        }).join("");
+      }
+
+      document.getElementById("totalMasuk").textContent = formatRupiah(masuk);
+      document.getElementById("totalKeluar").textContent = formatRupiah(keluar);
+      document.getElementById("saldoKas").textContent = formatRupiah(masuk - keluar);
+    }
+
+    async function loadSheetData() {
+      renderPengumuman();
+      populateMonthFilter(allKas);
+      renderKas(allKas);
+
+      if (!APPS_SCRIPT_URL) return;
+
+      try {
+        const res = await fetch(APPS_SCRIPT_URL);
+        const data = await res.json();
+        if (data.status === "success") {
+          if (Array.isArray(data.pengumuman) && data.pengumuman.length) {
+            allPengumuman = data.pengumuman;
+            renderPengumuman();
+          }
+          if (Array.isArray(data.kas) && data.kas.length) {
+            allKas = data.kas;
+            populateMonthFilter(allKas);
+            renderKas(allKas);
+          }
+        }
+      } catch (err) {
+        console.warn("Gagal memuat data dari Google Sheets, memakai data bawaan:", err);
+      }
+    }
+
+    const wargaForm = document.getElementById("wargaForm");
+    const formStatus = document.getElementById("formStatus");
+    const submitBtn = document.getElementById("submitBtn");
+
+    wargaForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      formStatus.className = "status-msg";
+      formStatus.style.display = "none";
+
+      const payload = {
+        tipe_form: document.getElementById("tipe_form").value,
+        nama: document.getElementById("nama").value.trim(),
+        nik: document.getElementById("nik").value.trim(),
+        wa: document.getElementById("wa").value.trim(),
+        alamat: document.getElementById("alamat").value.trim(),
+        detail: document.getElementById("detail").value.trim()
+      };
+
+      if (!APPS_SCRIPT_URL) {
+        formStatus.className = "status-msg ok";
+        formStatus.textContent = "Mode uji coba tampil: form siap terkirim (URL Google Apps Script belum dipasang).";
+        wargaForm.reset();
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Mengirim...";
+
+      try {
+        await fetch(APPS_SCRIPT_URL, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify(payload)
+        });
+
+        formStatus.className = "status-msg ok";
+        formStatus.textContent = "Pengajuan berhasil dikirim dan tercatat. Pengurus akan menindaklanjuti.";
+        wargaForm.reset();
+      } catch (err) {
+        formStatus.className = "status-msg err";
+        formStatus.textContent = "Terjadi kendala saat mengirim data. Silakan coba beberapa saat lagi.";
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Kirim Pengajuan";
+      }
+    });
+
+    loadSheetData();
+  </script>
+</body>
+</html>
