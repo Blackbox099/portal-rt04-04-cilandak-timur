@@ -1,0 +1,1220 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="1894.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+    span.s1 {font: 12.0px 'Lucida Grande'}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="id"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;Portal 04/04 Cilandak Timur&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>:root {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--bg: #f5f7f6;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--surface: #ffffff;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--surface-soft: #eaf2ee;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--text: #151e1a;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--muted: #3e4e47;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--primary: #175e46;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--primary-dark: #104533;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--accent: #c97214;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--border: #cfdcd5;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--danger: #a8281c;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--success: #166147;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--radius: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--shadow: 0 6px 20px rgba(21, 30, 26, 0.06);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>* {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-sizing: border-box;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>html {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>scroll-behavior: smooth;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 17px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--bg);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.68;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>a {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: inherit;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.container {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 1060px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 0 20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>header {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: sticky;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>top: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 40;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #ffffff;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-bottom: 1px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav-wrap {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>min-height: 72px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.brand {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.05rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.brand-badge {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 44px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 44px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--primary);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>place-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 800;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.95rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-shrink: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.brand small {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.82rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>nav {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>nav a {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 10px 14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.95rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: 0.2s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>nav a:hover,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>nav a.active {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--surface-soft);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--primary-dark);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.menu-toggle {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--surface);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>min-height: 44px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 8px 14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.95rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 36px 0 28px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-box {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(135deg, #134736 0%, #1d694f 100%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 34px 30px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: var(--shadow);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: 1.4fr 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 24px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.pill {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(255, 255, 255, 0.18);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #f3fbf7;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 6px 14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 999px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.85rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero h1 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: clamp(1.65rem, 3vw, 2.3rem);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.25;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero p {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #f2f7f4;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 22px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-row {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: inline-flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>min-height: 46px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 11px 18px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 11px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.96rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: 0.2s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-primary {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--accent);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-primary:hover {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>filter: brightness(0.95);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-light {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(255, 255, 255, 0.16);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid rgba(255, 255, 255, 0.35);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-light:hover {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(255, 255, 255, 0.24);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-outline {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--primary-dark);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1.5px solid var(--primary);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-card {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(255, 255, 255, 0.14);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid rgba(255, 255, 255, 0.25);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-card h3 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.05rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-card p {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.94rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #eef5f1;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.quick-list {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>list-style: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 9px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.94rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.quick-list li {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(0, 0, 0, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 10px 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>section {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 34px 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section-head {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: flex-end;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section-head h2 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.45rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.3;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section-head p {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.96rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.filter-group {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.filter-btn {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>min-height: 42px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 8px 16px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 999px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--surface);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.9rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.filter-btn.active {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--primary);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-color: var(--primary);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.grid-3 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: repeat(3, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 18px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.grid-2 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: repeat(2, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 18px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--surface);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: var(--radius);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 22px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: var(--shadow);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.badge {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 5px 11px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 999px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.8rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.03em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.badge-kegiatan {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #e1f2ea;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #12543d;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.badge-rutin {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #ffefd9;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #8c4b05;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.badge-layanan {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #e3ecfc;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #18428c;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.meta {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.88rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card h3 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.15rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.38;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card p {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.96rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.link-btn {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--primary-dark);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.96rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 6px 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: left;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.link-btn:hover {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-decoration: underline;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.form-box {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--surface);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 18px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 24px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: var(--shadow);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.form-box h3 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.15rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.form-grid {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: repeat(2, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.field {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.field.full {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-column: 1 / -1;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>label {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.94rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>input,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>select,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>textarea {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 12px 14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1.5px solid #b8c7bf;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.98rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: inherit;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>input:focus,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>select:focus,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>textarea:focus {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>outline: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-color: var(--primary);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.status-msg {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 13px 15px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.96rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.status-msg.ok {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #e3f5ec;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #12523a;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid #a8dec4;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.status-msg.err {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #fde8e6;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #962015;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid #f2b8b3;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.kas-toolbar {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.kas-toolbar label {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.92rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.kas-toolbar select {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: auto;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>min-width: 185px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>min-height: 42px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 8px 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.94rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.kas-summary {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: repeat(3, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.stat-box {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--surface);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 18px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.stat-box small {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.9rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.stat-box strong {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.28rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.table-wrap {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--surface);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow-x: auto;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: var(--shadow);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>table {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-collapse: collapse;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.96rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>th,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>td {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 13px 16px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: left;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-bottom: 1px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>white-space: nowrap;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>th {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--surface-soft);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.92rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--primary-dark);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.masuk {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--success);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.keluar {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--danger);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.modal-backdrop {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>inset: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(15, 23, 20, 0.6);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 60;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.modal-backdrop.open {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.modal {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 18px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 560px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 26px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.modal h3 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 10px 0 6px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.35;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.modal p {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.98rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>footer {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 24px 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-top: 1px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--surface);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.92rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (max-width: 820px) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.hero-box,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.grid-3,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.grid-2,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.kas-summary,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.form-grid {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>grid-template-columns: 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.menu-toggle {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>nav {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding-bottom: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>nav.open {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.nav-wrap {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container nav-wrap"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a href="#beranda" class="brand"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="brand-badge"&gt;04/04&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Portal 04/04 Cilandak Timur</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;small&gt;RT 004 / RW 004 · Jakarta Selatan&lt;/small&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/a&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="menu-toggle" id="menuToggle" aria-label="Buka Menu"&gt;Menu&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;nav id="mainNav"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#beranda" class="active"&gt;Beranda&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#pengumuman"&gt;Info &amp; Kegiatan&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#layanan"&gt;Layanan Warga&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#kas"&gt;Kas Warga&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#kontak"&gt;Kontak&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;main&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="hero" id="beranda"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="hero-box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="pill"&gt;Info Lingkungan &amp; Layanan Warga&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h1&gt;Kabar RT 004 / RW 004 Cilandak Timur dalam Satu Tempat&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>Cek jadwal kegiatan warga, ajukan surat pengantar secara online, lapor tamu,</p>
+<p class="p1"><span class="Apple-converted-space">              </span>dan pantau catatan kas lingkungan dengan jelas dan mudah dari HP.</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="btn-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;a href="#layanan" class="btn btn-primary"&gt;Ajukan Layanan Warga&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;a href="#pengumuman" class="btn btn-light"&gt;Lihat Info Terbaru&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="hero-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3&gt;Pintasan Cepat Warga&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;Semua informasi dan layanan utama mudah diakses:&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;ul class="quick-list"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;li&gt;&lt;strong&gt;Surat Pengantar:&lt;/strong&gt; Isi form online, diproses pengurus&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;li&gt;&lt;strong&gt;Kas Lingkungan:&lt;/strong&gt; Bisa difilter per bulan &amp; transparan&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;li&gt;&lt;strong&gt;Kontak Langsung:&lt;/strong&gt; Terhubung ke WhatsApp pengurus&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="pengumuman"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="section-head"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h2&gt;Info &amp; Kegiatan Warga&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;Pengumuman penting, agenda lingkungan, dan catatan kegiatan terbaru.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="filter-group" id="filterGroup"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button class="filter-btn active" data-filter="semua"&gt;Semua&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button class="filter-btn" data-filter="kegiatan"&gt;Kegiatan&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button class="filter-btn" data-filter="rutin"&gt;Rutin&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button class="filter-btn" data-filter="layanan"&gt;Layanan&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="grid-3" id="pengumumanGrid"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="layanan"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="section-head"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h2&gt;Layanan Warga Online&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;Kirim pengajuan surat pengantar, laporan tamu, atau aspirasi lingkungan.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="form-box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Form Pengajuan &amp; Laporan Warga&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;form id="wargaForm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="form-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="field"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;label for="tipe_form"&gt;Jenis Layanan&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;select id="tipe_form" name="tipe_form" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;option value="Surat Pengantar"&gt;Surat Pengantar (Domisili / KTP / KK / dll.)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;option value="Lapor Tamu"&gt;Lapor Tamu / Penghuni Baru&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;option value="Aspirasi"&gt;Aspirasi / Keluhan Lingkungan&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="field"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;label for="nama"&gt;Nama Lengkap&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;input type="text" id="nama" name="nama" placeholder="Sesuai KTP" required /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="field"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;label for="nik"&gt;NIK (Opsional untuk Aspirasi)&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;input type="text" id="nik" name="nik" placeholder="16 digit NIK" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="field"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;label for="wa"&gt;Nomor WhatsApp Aktif&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;input type="text" id="wa" name="wa" placeholder="Contoh: 0812xxxxxxxx" required /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="field full"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;label for="alamat"&gt;Alamat / Blok / No. Rumah&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;input type="text" id="alamat" name="alamat" placeholder="RT 004 / RW 004, Cilandak Timur" required /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="field full"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;label for="detail"&gt;Keperluan / Detail Laporan&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;textarea id="detail" name="detail" rows="3" placeholder="Tuliskan keperluan surat, data tamu, atau detail aspirasi warga..." required&gt;&lt;/textarea&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="btn-row" style="margin-top: 18px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;button type="submit" class="btn btn-primary" id="submitBtn"&gt;Kirim Pengajuan&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="status-msg" id="formStatus"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/form&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="kas"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="section-head"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h2&gt;Catatan Kas Lingkungan&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;Rekap pemasukan dan pengeluaran kas RT 004 / RW 004.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="kas-toolbar"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label for="kasMonthFilter"&gt;Pilih Bulan:&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;select id="kasMonthFilter"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="semua"&gt;Semua Bulan&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="kas-summary"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="stat-box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;small&gt;Total Pemasukan&lt;/small&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;strong id="totalMasuk" class="masuk"&gt;Rp0&lt;/strong&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="stat-box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;small&gt;Total Pengeluaran&lt;/small&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;strong id="totalKeluar" class="keluar"&gt;Rp0&lt;/strong&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="stat-box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;small&gt;Saldo Kas Saat Ini&lt;/small&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;strong id="saldoKas"&gt;Rp0&lt;/strong&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="table-wrap"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;thead&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;th&gt;Tanggal&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;th&gt;Uraian&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;th&gt;Jenis&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;th&gt;Nominal&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/thead&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;tbody id="kasBody"&gt;&lt;/tbody&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="kontak"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="section-head"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h2&gt;Kontak &amp; Koordinasi Pengurus&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;Hubungi pengurus untuk keperluan administratif atau koordinasi warga.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="grid-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="badge badge-layanan"&gt;Pengurus Lingkungan&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;h3&gt;Ketua RT 004 / RW 004&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;p&gt;Koordinasi warga, persetujuan surat pengantar, dan informasi kegiatan lingkungan.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="meta" id="waDisplayText"&gt;WhatsApp: 0812-0000-0000&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="btn-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;a href="#" id="waPengurusBtn" target="_blank" rel="noopener" class="btn btn-outline"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>Chat WhatsApp Pengurus</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="badge badge-rutin"&gt;Lokasi Wilayah&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;h3&gt;Kelurahan Cilandak Timur&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;p&gt;Kecamatan Pasar Minggu, Jakarta Selatan · Layanan administrasi warga RT 004 / RW 004.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="btn-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;a href="#layanan" class="btn btn-outline"&gt;Isi Form Online&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/main&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="modal-backdrop" id="detailModal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="modal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span class="badge badge-kegiatan" id="modalBadge"&gt;Info&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h3 id="modalTitle"&gt;Judul&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="meta" id="modalMeta" style="margin-bottom: 12px;"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p id="modalBody"&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="btn btn-primary" id="closeModal"&gt;Tutup&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;footer&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>Portal 04/04 Cilandak Timur · Dibuat untuk kemudahan informasi &amp; layanan warga</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// ==========================================</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// KONFIGURASI UTAMA (EDIT BAGIAN INI)</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// ==========================================</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const APPS_SCRIPT_URL = ""https://script.google.com/macros/s/AKfycbyvNrOcqU1NSq16LvUxlpCYpCSIBe8tgGPma6wacT1Kyh-ro5gOQ53b5wsdINSmyfhzEA/exec;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const WA_PENGURUS = "6281200000000"; // Format internasional tanpa '+', contoh: 6281234567890</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const WA_PENGURUS_LABEL = "0812-0000-0000";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const WA_PENGURUS_PESAN = "Assalamu'alaikum, saya warga RT 004 / RW 004 Cilandak Timur ingin bertanya/berkoordinasi.";</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const fallbackPengumuman = [</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{</p>
+<p class="p1"><span class="Apple-converted-space">        </span>id: "1",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>kategori: "kegiatan",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>tanggal: "06 Des 2026",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>judul: "Kerja Bakti &amp; Bersih Saluran Air Lingkungan",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>lokasi: "Area RT 004 / RW 004",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>ringkasan: "Gotong royong pembersihan saluran air dan perapian lingkungan jelang musim hujan.",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>isi: "Ajak warga untuk berkumpul pukul 07.30 WIB dengan membawa alat kebersihan masing-masing. Air minum dan konsumsi ringan disiapkan pengurus."</p>
+<p class="p1"><span class="Apple-converted-space">      </span>},</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{</p>
+<p class="p1"><span class="Apple-converted-space">        </span>id: "2",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>kategori: "rutin",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>tanggal: "10 Des 2026",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>judul: "Jadwal Posyandu &amp; Layanan Kesehatan Warga",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>lokasi: "Balai / Pos Warga",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>ringkasan: "Pemeriksaan kesehatan rutin balita dan warga lanjut usia bersama kader setempat.",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>isi: "Pelayanan dimulai pukul 08.30 WIB sampai selesai. Harap membawa kartu kontrol atau identitas bila ada."</p>
+<p class="p1"><span class="Apple-converted-space">      </span>},</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{</p>
+<p class="p1"><span class="Apple-converted-space">        </span>id: "3",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>kategori: "layanan",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>tanggal: "01 Des 2026",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>judul: "Pengajuan Surat Pengantar Kini Bisa via Form Online",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>lokasi: "Layanan Warga Online",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>ringkasan: "Warga dapat mengisi data awal secara online sebelum proses verifikasi pengurus.",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>isi: "Pastikan nama, NIK, alamat, dan nomor WhatsApp aktif terisi dengan benar agar pengurus dapat menghubungi proses lanjutan."</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const fallbackKas = [</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{ tanggal: "01 Des 2026", uraian: "Iuran kas warga bulan berjalan", jenis: "masuk", nominal: 1500000 },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{ tanggal: "03 Des 2026", uraian: "Pembelian plastik sampah &amp; perlengkapan kerja bakti", jenis: "keluar", nominal: 275000 },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{ tanggal: "05 Nov 2026", uraian: "Iuran kas warga bulan sebelumnya", jenis: "masuk", nominal: 1400000 },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{ tanggal: "18 Nov 2026", uraian: "Perawatan lampu penerangan jalan lingkungan", jenis: "keluar", nominal: 350000 }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>let allPengumuman = [...fallbackPengumuman];</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let allKas = [...fallbackKas];</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let activeFilter = "semua";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let activeMonth = "semua";</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Pasang link &amp; teks WhatsApp Pengurus</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const waClean = (WA_PENGURUS || "").replace(/\D/g, "");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const waBtn = document.getElementById("waPengurusBtn");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const waDisplay = document.getElementById("waDisplayText");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (waClean) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>waBtn.href = `https://wa.me/${waClean}?text=${encodeURIComponent(WA_PENGURUS_PESAN)}`;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (waDisplay &amp;&amp; WA_PENGURUS_LABEL) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>waDisplay.textContent = `WhatsApp: ${WA_PENGURUS_LABEL}`;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Menu mobile</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const menuToggle = document.getElementById("menuToggle");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const mainNav = document.getElementById("mainNav");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>menuToggle.addEventListener("click", () =&gt; mainNav.classList.toggle("open"));</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.querySelectorAll("#mainNav a").forEach((link) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>link.addEventListener("click", () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.querySelectorAll("#mainNav a").forEach((a) =&gt; a.classList.remove("active"));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>link.classList.add("active");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>mainNav.classList.remove("open");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function formatRupiah(num) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>return "Rp" + Number(num || 0).toLocaleString("id-ID");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function badgeClass(kat) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const k = (kat || "").toLowerCase();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (k === "rutin") return "badge-rutin";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (k === "layanan") return "badge-layanan";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>return "badge-kegiatan";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function renderPengumuman() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const grid = document.getElementById("pengumumanGrid");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const filtered = activeFilter === "semua"</p>
+<p class="p1"><span class="Apple-converted-space">        </span>? allPengumuman</p>
+<p class="p1"><span class="Apple-converted-space">        </span>: allPengumuman.filter((item) =&gt; (item.kategori || "").toLowerCase() === activeFilter);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (!filtered.length) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>grid.innerHTML = `&lt;div class="card"&gt;&lt;p&gt;Belum ada informasi untuk kategori ini.&lt;/p&gt;&lt;/div&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid.innerHTML = filtered.map((item, idx) =&gt; `</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;article class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="badge ${badgeClass(item.kategori)}"&gt;${item.kategori || "Info"}&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3&gt;${item.judul || "-"}&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="meta"&gt;${item.tanggal || ""} ${item.lokasi ? "· " + item.lokasi : ""}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p style="margin-top: 8px;"&gt;${item.ringkasan || ""}&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button class="link-btn" data-idx="${idx}"&gt;Baca selengkapnya <span class="s1">→</span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/article&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>`).join("");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid.querySelectorAll(".link-btn").forEach((btn) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>btn.addEventListener("click", () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>const item = filtered[Number(btn.dataset.idx)];</p>
+<p class="p1"><span class="Apple-converted-space">          </span>openModal(item);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const modal = document.getElementById("detailModal");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function openModal(item) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById("modalBadge").className = "badge " + badgeClass(item.kategori);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById("modalBadge").textContent = item.kategori || "Info";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById("modalTitle").textContent = item.judul || "";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById("modalMeta").textContent = `${item.tanggal || ""} ${item.lokasi ? "· " + item.lokasi : ""}`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById("modalBody").textContent = item.isi || item.ringkasan || "";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>modal.classList.add("open");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("closeModal").addEventListener("click", () =&gt; modal.classList.remove("open"));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>modal.addEventListener("click", (e) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (e.target === modal) modal.classList.remove("open");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.querySelectorAll(".filter-btn").forEach((btn) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>btn.addEventListener("click", () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.querySelectorAll(".filter-btn").forEach((b) =&gt; b.classList.remove("active"));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>btn.classList.add("active");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>activeFilter = btn.dataset.filter;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>renderPengumuman();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Ekstrak kunci bulan &amp; label bahasa Indonesia dari kolom tanggal</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const BULAN_MAP = {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>jan: { key: "01", label: "Januari" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>januari: { key: "01", label: "Januari" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>feb: { key: "02", label: "Februari" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>februari: { key: "02", label: "Februari" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>mar: { key: "03", label: "Maret" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>maret: { key: "03", label: "Maret" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>apr: { key: "04", label: "April" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>april: { key: "04", label: "April" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>mei: { key: "05", label: "Mei" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>may: { key: "05", label: "Mei" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>jun: { key: "06", label: "Juni" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>juni: { key: "06", label: "Juni" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>jul: { key: "07", label: "Juli" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>juli: { key: "07", label: "Juli" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>agu: { key: "08", label: "Agustus" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ags: { key: "08", label: "Agustus" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>agustus: { key: "08", label: "Agustus" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>sep: { key: "09", label: "September" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>september: { key: "09", label: "September" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>okt: { key: "10", label: "Oktober" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>oct: { key: "10", label: "Oktober" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>oktober: { key: "10", label: "Oktober" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>nov: { key: "11", label: "November" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>november: { key: "11", label: "November" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>des: { key: "12", label: "Desember" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>dec: { key: "12", label: "Desember" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>desember: { key: "12", label: "Desember" }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const BULAN_NAMA = {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>"01": "Januari", "02": "Februari", "03": "Maret", "04": "April",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>"05": "Mei", "06": "Juni", "07": "Juli", "08": "Agustus",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>"09": "September", "10": "Oktober", "11": "November", "12": "Desember"</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function parseMonthInfo(tanggalVal) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (!tanggalVal) return null;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (tanggalVal instanceof Date &amp;&amp; !isNaN(tanggalVal)) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const y = tanggalVal.getFullYear();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const m = String(tanggalVal.getMonth() + 1).padStart(2, "0");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>return { key: `${y}-${m}`, label: `${BULAN_NAMA[m]} ${y}` };</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const raw = String(tanggalVal).trim();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const isoMatch = raw.match(/^(\d{4})[-/](\d{1,2})[-/](\d{1,2})/);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (isoMatch) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const y = isoMatch[1];</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const m = String(isoMatch[2]).padStart(2, "0");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (BULAN_NAMA[m]) return { key: `${y}-${m}`, label: `${BULAN_NAMA[m]} ${y}` };</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const dmyMatch = raw.match(/^\d{1,2}[-/](\d{1,2})[-/](\d{4})/);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (dmyMatch) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const m = String(dmyMatch[1]).padStart(2, "0");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const y = dmyMatch[2];</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (BULAN_NAMA[m]) return { key: `${y}-${m}`, label: `${BULAN_NAMA[m]} ${y}` };</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const lower = raw.toLowerCase();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const yearMatch = lower.match(/\b(20\d{2})\b/);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const year = yearMatch ? yearMatch[1] : "";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>for (const token of Object.keys(BULAN_MAP)) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const regex = new RegExp(`\\b${token}\\b`, "i");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (regex.test(lower)) {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>const info = BULAN_MAP[token];</p>
+<p class="p1"><span class="Apple-converted-space">          </span>return {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>key: year ? `${year}-${info.key}` : info.key,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>label: year ? `${info.label} ${year}` : info.label</p>
+<p class="p1"><span class="Apple-converted-space">          </span>};</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>return null;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function populateMonthFilter(kasList) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const select = document.getElementById("kasMonthFilter");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const map = new Map();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>(kasList || []).forEach((row) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const info = parseMonthInfo(row.tanggal);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (info &amp;&amp; !map.has(info.key)) {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>map.set(info.key, info.label);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const sortedKeys = Array.from(map.keys()).sort().reverse();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (activeMonth !== "semua" &amp;&amp; !map.has(activeMonth)) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>activeMonth = "semua";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>select.innerHTML = `&lt;option value="semua"&gt;Semua Bulan&lt;/option&gt;` + sortedKeys.map((k) =&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>`&lt;option value="${k}" ${k === activeMonth ? "selected" : ""}&gt;${map.get(k)}&lt;/option&gt;`</p>
+<p class="p1"><span class="Apple-converted-space">      </span>).join("");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("kasMonthFilter").addEventListener("change", (e) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>activeMonth = e.target.value;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>renderKas(allKas);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function renderKas(kasList) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const tbody = document.getElementById("kasBody");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const items = (kasList || []).filter((row) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (activeMonth === "semua") return true;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const info = parseMonthInfo(row.tanggal);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>return info &amp;&amp; info.key === activeMonth;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>let masuk = 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>let keluar = 0;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (!items.length) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>tbody.innerHTML = `&lt;tr&gt;&lt;td colspan="4"&gt;Belum ada catatan kas untuk pilihan bulan ini.&lt;/td&gt;&lt;/tr&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>tbody.innerHTML = items.map((row) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>const jenis = (row.jenis || "").toLowerCase();</p>
+<p class="p1"><span class="Apple-converted-space">          </span>const nominal = Number(row.nominal || 0);</p>
+<p class="p1"><span class="Apple-converted-space">          </span>if (jenis === "masuk") masuk += nominal;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>if (jenis === "keluar") keluar += nominal;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>return `</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;td&gt;${row.tanggal || "-"}&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;td&gt;${row.uraian || "-"}&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;td class="${jenis === "keluar" ? "keluar" : "masuk"}"&gt;${jenis === "keluar" ? "Keluar" : "Masuk"}&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;td class="${jenis === "keluar" ? "keluar" : "masuk"}"&gt;${formatRupiah(nominal)}&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}).join("");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById("totalMasuk").textContent = formatRupiah(masuk);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById("totalKeluar").textContent = formatRupiah(keluar);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById("saldoKas").textContent = formatRupiah(masuk - keluar);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>async function loadSheetData() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>renderPengumuman();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>populateMonthFilter(allKas);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>renderKas(allKas);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (!APPS_SCRIPT_URL) return;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>try {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const res = await fetch(APPS_SCRIPT_URL);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const data = await res.json();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (data.status === "success") {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>if (Array.isArray(data.pengumuman) &amp;&amp; data.pengumuman.length) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>allPengumuman = data.pengumuman;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>renderPengumuman();</p>
+<p class="p1"><span class="Apple-converted-space">          </span>}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>if (Array.isArray(data.kas) &amp;&amp; data.kas.length) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>allKas = data.kas;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>populateMonthFilter(allKas);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>renderKas(allKas);</p>
+<p class="p1"><span class="Apple-converted-space">          </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>} catch (err) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>console.warn("Gagal memuat data dari Google Sheets, memakai data bawaan:", err);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const wargaForm = document.getElementById("wargaForm");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const formStatus = document.getElementById("formStatus");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const submitBtn = document.getElementById("submitBtn");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>wargaForm.addEventListener("submit", async (e) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>formStatus.className = "status-msg";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>formStatus.style.display = "none";</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const payload = {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>tipe_form: document.getElementById("tipe_form").value,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>nama: document.getElementById("nama").value.trim(),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>nik: document.getElementById("nik").value.trim(),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>wa: document.getElementById("wa").value.trim(),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>alamat: document.getElementById("alamat").value.trim(),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>detail: document.getElementById("detail").value.trim()</p>
+<p class="p1"><span class="Apple-converted-space">      </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (!APPS_SCRIPT_URL) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>formStatus.className = "status-msg ok";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>formStatus.textContent = "Mode uji coba tampil: form siap terkirim (URL Google Apps Script belum dipasang).";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>wargaForm.reset();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>submitBtn.disabled = true;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>submitBtn.textContent = "Mengirim...";</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>try {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>await fetch(APPS_SCRIPT_URL, {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>method: "POST",</p>
+<p class="p1"><span class="Apple-converted-space">          </span>mode: "no-cors",</p>
+<p class="p1"><span class="Apple-converted-space">          </span>headers: { "Content-Type": "text/plain;charset=utf-8" },</p>
+<p class="p1"><span class="Apple-converted-space">          </span>body: JSON.stringify(payload)</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>formStatus.className = "status-msg ok";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>formStatus.textContent = "Pengajuan berhasil dikirim dan tercatat. Pengurus akan menindaklanjuti.";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>wargaForm.reset();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>} catch (err) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>formStatus.className = "status-msg err";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>formStatus.textContent = "Terjadi kendala saat mengirim data. Silakan coba beberapa saat lagi.";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>} finally {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>submitBtn.disabled = false;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>submitBtn.textContent = "Kirim Pengajuan";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>loadSheetData();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
