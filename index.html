@@ -319,6 +319,26 @@
       gap: 16px;
     }
 
+    .card-photo {
+      width: 100%;
+      height: 185px;
+      object-fit: cover;
+      border-radius: 11px;
+      margin-bottom: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+    }
+
+    .modal-photo {
+      width: 100%;
+      max-height: 280px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 14px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+    }
+
     .badge {
       display: inline-block;
       padding: 5px 11px;
@@ -501,7 +521,6 @@
       display: block;
     }
 
-    /* Grafik Batang Pemasukan vs Pengeluaran */
     .chart-card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -665,6 +684,8 @@
       width: 100%;
       padding: 26px;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+      max-height: 90vh;
+      overflow-y: auto;
     }
 
     .modal h3 {
@@ -958,6 +979,7 @@
       <span class="badge badge-kegiatan" id="modalBadge">Info</span>
       <h3 id="modalTitle">Judul</h3>
       <div class="meta" id="modalMeta" style="margin-bottom: 12px;"></div>
+      <img id="modalPhoto" class="modal-photo" alt="" style="display: none;" />
       <p id="modalBody"></p>
       <button class="btn btn-primary" id="closeModal">Tutup</button>
     </div>
@@ -983,7 +1005,8 @@
         judul: "Kerja Bakti & Bersih Saluran Air Lingkungan",
         lokasi: "Area RT 004 / RW 004",
         ringkasan: "Gotong royong pembersihan saluran air dan perapian lingkungan jelang musim hujan.",
-        isi: "Ajak warga untuk berkumpul pukul 07.30 WIB dengan membawa alat kebersihan masing-masing. Air minum dan konsumsi ringan disiapkan pengurus."
+        isi: "Ajak warga untuk berkumpul pukul 07.30 WIB dengan membawa alat kebersihan masing-masing. Air minum dan konsumsi ringan disiapkan pengurus.",
+        foto: ""
       },
       {
         id: "2",
@@ -992,7 +1015,8 @@
         judul: "Jadwal Posyandu & Layanan Kesehatan Warga",
         lokasi: "Balai / Pos Warga",
         ringkasan: "Pemeriksaan kesehatan rutin balita dan warga lanjut usia bersama kader setempat.",
-        isi: "Pelayanan dimulai pukul 08.30 WIB sampai selesai. Harap membawa kartu kontrol atau identitas bila ada."
+        isi: "Pelayanan dimulai pukul 08.30 WIB sampai selesai. Harap membawa kartu kontrol atau identitas bila ada.",
+        foto: ""
       },
       {
         id: "3",
@@ -1001,7 +1025,8 @@
         judul: "Pengajuan Surat Pengantar Kini Bisa via Form Online",
         lokasi: "Layanan Warga Online",
         ringkasan: "Warga dapat mengisi data awal secara online sebelum proses verifikasi pengurus.",
-        isi: "Pastikan nama, NIK, alamat, dan nomor WhatsApp aktif terisi dengan benar agar pengurus dapat menghubungi proses lanjutan."
+        isi: "Pastikan nama, NIK, alamat, dan nomor WhatsApp aktif terisi dengan benar agar pengurus dapat menghubungi proses lanjutan.",
+        foto: ""
       }
     ];
 
@@ -1039,6 +1064,24 @@
       });
     });
 
+    function normalizePhotoUrl(url) {
+      const raw = String(url || "").trim();
+      if (!raw) return "";
+      const driveMatch = raw.match(/drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]+)/);
+      if (driveMatch && driveMatch[1]) {
+        return `https://drive.google.com/uc?export=view&id=${driveMatch[1]}`;
+      }
+      return raw;
+    }
+
+    function escapeAttr(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/"/g, "&quot;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;");
+    }
+
     function formatRupiah(num) {
       return "Rp" + Number(num || 0).toLocaleString("id-ID");
     }
@@ -1061,17 +1104,25 @@
         return;
       }
 
-      grid.innerHTML = filtered.map((item, idx) => `
-        <article class="card">
-          <div>
-            <span class="badge ${badgeClass(item.kategori)}">${item.kategori || "Info"}</span>
-            <h3>${item.judul || "-"}</h3>
-            <div class="meta">${item.tanggal || ""} ${item.lokasi ? "· " + item.lokasi : ""}</div>
-            <p style="margin-top: 8px;">${item.ringkasan || ""}</p>
-          </div>
-          <button class="link-btn" data-idx="${idx}">Baca selengkapnya →</button>
-        </article>
-      `).join("");
+      grid.innerHTML = filtered.map((item, idx) => {
+        const photoSrc = normalizePhotoUrl(item.foto);
+        const photoHtml = photoSrc
+          ? `<img src="${escapeAttr(photoSrc)}" alt="${escapeAttr(item.judul || "Foto kegiatan")}" class="card-photo" loading="lazy" onerror="this.style.display='none'" />`
+          : "";
+
+        return `
+          <article class="card">
+            <div>
+              ${photoHtml}
+              <span class="badge ${badgeClass(item.kategori)}">${item.kategori || "Info"}</span>
+              <h3>${item.judul || "-"}</h3>
+              <div class="meta">${item.tanggal || ""} ${item.lokasi ? "· " + item.lokasi : ""}</div>
+              <p style="margin-top: 8px;">${item.ringkasan || ""}</p>
+            </div>
+            <button class="link-btn" data-idx="${idx}">Baca selengkapnya →</button>
+          </article>
+        `;
+      }).join("");
 
       grid.querySelectorAll(".link-btn").forEach((btn) => {
         btn.addEventListener("click", () => {
@@ -1087,6 +1138,19 @@
       document.getElementById("modalBadge").textContent = item.kategori || "Info";
       document.getElementById("modalTitle").textContent = item.judul || "";
       document.getElementById("modalMeta").textContent = `${item.tanggal || ""} ${item.lokasi ? "· " + item.lokasi : ""}`;
+
+      const modalPhoto = document.getElementById("modalPhoto");
+      const photoSrc = normalizePhotoUrl(item.foto);
+      if (photoSrc) {
+        modalPhoto.src = photoSrc;
+        modalPhoto.alt = item.judul || "Foto kegiatan";
+        modalPhoto.style.display = "block";
+        modalPhoto.onerror = () => { modalPhoto.style.display = "none"; };
+      } else {
+        modalPhoto.removeAttribute("src");
+        modalPhoto.style.display = "none";
+      }
+
       document.getElementById("modalBody").textContent = item.isi || item.ringkasan || "";
       modal.classList.add("open");
     }
